@@ -1,0 +1,150 @@
+{
+  "heading": "G2_Action Verb",
+  "topics": [
+    {
+      "heading": "Action Verb",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which word shows what the butterfly does?",
+    "options": [{ "text": "pretty" }, { "text": "fly" }, { "text": "wing" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "The chef _____ the vegetables for the soup.",
+    "options": [{ "text": "sings" }, { "text": "chops" }, { "text": "flew" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Which is the action word in 'The lion roars loudly'?",
+    "options": [{ "text": "roars" }, { "text": "lion" }, { "text": "loudly" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "The students _____ their hands before answering.",
+    "options": [{ "text": "raise" }, { "text": "fly" }, { "text": "shouted" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which word shows an action?",
+    "options": [{ "text": "happy" }, { "text": "smile" }, { "text": "friendly" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "I _____ my favourite song every morning.",
+    "options": [{ "text": "sing" }, { "text": "dance" }, { "text": "laugh" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "What is the action in 'The frog leaps into the pond'?",
+    "options": [{ "text": "frog" }, { "text": "leaps" }, { "text": "pond" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which word shows what a bird does?",
+    "options": [{ "text": "feather" }, { "text": "nest" }, { "text": "chirp" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Which is the action word in 'The boy throws the ball'?",
+    "options": [{ "text": "boy" }, { "text": "throws" }, { "text": "ball" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "We _____ our room every weekend.",
+    "options": [{ "text": "clean" }, { "text": "sleep" }, { "text": "cry" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Which word shows an action?",
+    "options": [{ "text": "loud" }, { "text": "shout" }, { "text": "noisy" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "The baby _____ when it's hungry.",
+    "options": [{ "text": "cries" }, { "text": "fly" }, { "text": "hide" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "They _____ to school by bus every day.",
+    "options": [{ "text": "go" }, { "text": "fly" }, { "text": "jump" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Which is the action in 'The fish swims in the aquarium'?",
+    "options": [{ "text": "fish" }, { "text": "swims" }, { "text": "aquarium" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "I _____ my hands after playing outside.",
+    "options": [{ "text": "wash" }, { "text": "hide" }, { "text": "sleep" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Which word shows what a dog might do?",
+    "options": [{ "text": "fur" }, { "text": "bark" }, { "text": "paw" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Which is the action word in 'The girl skips rope'?",
+    "options": [{ "text": "girl" }, { "text": "rope" }, { "text": "skips" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Which word shows an action?",
+    "options": [{ "text": "run" }, { "text": "quick" }, { "text": "fast" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "What is the action in 'The rabbit hops in the garden'?",
+    "options": [{ "text": "rabbit" }, { "text": "hops" }, { "text": "garden" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Choose the correct spelling:",
+    "options": [{ "text": "Garden" }, { "text": "Gurden" }, { "text": "Gerden" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word enchanted mean?",
+    "options": [{ "text": "Ordinary or simple" }, { "text": "Magical or special" }, { "text": "Scary or dark" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "The phrase crystal-clear means:",
+    "options": [{ "text": "Very cloudy and hard to see" }, { "text": "Very clear and easy to see through" }, { "text": "Shiny but dirty" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does altogether mean?",
+    "options": [{ "text": "Everyone in one place" }, { "text": "A little bit or halfway" }, { "text": "Completely or entirely" }],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
